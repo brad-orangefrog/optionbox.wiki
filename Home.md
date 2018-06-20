@@ -6,9 +6,10 @@ This plugin is an attempt to create an insanely light-weight user interface cont
 
 ## Include Resource Files
 Include the style sheet:
-`<link rel="stylesheet" href="optionbox.css">`
-Include the script file:
-`<script src="optionbox.js"></script>`
+```html
+<link rel="stylesheet" href="optionbox.css">
+<script src="optionbox.js"></script>
+`
 
 ## Initialize the Plugin
 ```javascript
