@@ -18,3 +18,26 @@ $( document ).ready(function() {
         width: 'auto'
 });
 ```
+## Create a Trigger Element
+The trigger element should contain a **data-box** attribute identifying which OptionBox content it will control.
+```html
+<a class="btn optionbox-trigger" data-box="dialog-email"><i class="material-icons">email</i></a>
+```
+
+## Draw Your OptionBox
+```html
+<div id="dialog-email" class="optionbox">
+	<div class="optionbox-padding">
+		<ul>
+			<li><a href="#">Send Message</a></li>
+		</ul>
+		<p>You can search for things here:</p>
+		<hr />
+		<p>You can search for things here:</p>
+		<hr />
+		<p>You can search for things here:</p>
+		<input type="text" placeholder="Click me - I stay active" />
+	</div>
+</div>
+
+```
