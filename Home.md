@@ -5,14 +5,11 @@ This plugin is an attempt to create an insanely light-weight user interface cont
 * [Visit the Materialize homepage](https://materializecss.com/)
 
 ## Include Resource Files
-`
-<link rel="stylesheet" href="optionbox.css">
-<script src="optionbox.js"></script>
-`
+`<link rel="stylesheet" href="optionbox.css">`
+`<script src="optionbox.js"></script>`
 
 ## Initialize the Plugin
-`$( document ).ready(function() {
-    $(".optionbox").OptionBox({
-        width: 'auto'
-});
-`
+`$( document ).ready(function() {`
+`    $(".optionbox").OptionBox({`
+`        width: 'auto'`
+`});`
